@@ -118,7 +118,7 @@ function useNaverMapsScript() {
     }
     const script = document.createElement("script");
     script.id = "naver-maps-sdk";
-    script.src = `https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=${NAVER_CLIENT_ID}&submodules=geocoder`;
+    script.src = `https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=${NAVER_CLIENT_ID}&submodules=geocoder`;
     script.async = true;
     script.onload = () => {
       // 인증 실패 시에도 스크립트 자체는 로드되지만 window.naver.maps.Map 생성 시 오류가 남
